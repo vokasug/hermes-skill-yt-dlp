@@ -18,7 +18,7 @@ metadata:
 
 ## Environment
 
-- Бинарник: `~/.local/bin/yt-dlp` (v2026.08.19, macOS universal). Репо: https://github.com/yt-dlp/yt-dlp (канал `stable`).
+- Бинарник: `~/.local/bin/yt-dlp` (v2026.10.21, macOS universal). Репо: https://github.com/yt-dlp/yt-dlp (канал `stable`).
 - ffmpeg 9.0.1 есть в PATH — склейка DASH-потоков и `-x` работают
 - node v22 есть, НО yt-dlp включает по умолчанию только **deno** (не установлен).
   **ВСЕГДА добавляй `--js-runtimes node`** — без него YouTube отдаёт урезанные форматы
